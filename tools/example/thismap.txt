@@ -1,0 +1,2 @@
+!thismap.blast	The big blast
+!thismap.blast.about	Blows up the stones around the temple.

@@ -1,0 +1,8 @@
+{
+  "origin": "https://s2-modders.github.io",
+  "base": "/sadk-handbook/",
+  "edition": "0.5",
+  "game": "https://github.com/S2-modders/sadk-remake",
+  "download": "https://github.com/S2-modders/sadk-remake/releases/latest",
+  "issues": "https://github.com/S2-modders/sadk-handbook/issues"
+}
